@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#14b8a6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="armorGrad" x1="220" y1="80" x2="420" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accentGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="accentTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="20" fill="#090f1d"/>
+  <rect width="640" height="360" rx="20" fill="url(#bgGlow)"/>
+  <!-- Grid Floor -->
+  <g stroke="#1e293b" stroke-opacity="0.55" stroke-width="1">
+    <path d="M40 280h560M20 315h600M80 250h480"/>
+    <path d="M160 250L80 355M240 250L200 355M320 250v105M400 250l40 105M480 250l80 105"/>
+  </g>
+  <!-- Energy Ring -->
+  <ellipse cx="320" cy="275" rx="135" ry="26" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="10 6"/>
+  <ellipse cx="320" cy="275" rx="95" ry="17" stroke="#f59e0b" stroke-opacity="0.6" stroke-width="1.5"/>
+  <!-- Boss Silhouette / Geometric Guardian -->
+  <polygon points="320,62 372,110 352,165 288,165 268,110" fill="url(#armorGrad)" stroke="url(#accentGold)" stroke-width="2.5"/>
+  <!-- Horns -->
+  <path d="M276 105L232 62L262 122Z" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <path d="M364 105L408 62L378 122Z" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <!-- Eyes -->
+  <polygon points="295,118 312,124 298,131" fill="#2dd4bf"/>
+  <polygon points="345,118 328,124 342,131" fill="#2dd4bf"/>
+  <!-- Core Chest -->
+  <path d="M250 175L320 158L390 175L372 248L320 264L268 248Z" fill="url(#armorGrad)" stroke="#334155" stroke-width="2"/>
+  <polygon points="320,178 340,204 320,232 300,204" fill="url(#accentTeal)" fill-opacity="0.85"/>
+  <!-- Floating Runes -->
+  <circle cx="155" cy="145" r="14" stroke="#f59e0b" stroke-opacity="0.7" stroke-width="1.5" fill="#0f172a"/>
+  <path d="M155 137v16M147 145h16" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="485" cy="135" r="14" stroke="#14b8a6" stroke-opacity="0.7" stroke-width="1.5" fill="#0f172a"/>
+  <polygon points="485,127 492,139 478,139" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+  <!-- Spell Beams -->
+  <path d="M110 295 Q210 230 302 204" stroke="#2dd4bf" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.75"/>
+  <path d="M530 295 Q430 230 338 204" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.75"/>
+</svg>

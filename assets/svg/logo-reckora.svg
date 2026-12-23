@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="40" height="40" rx="11" fill="#0d1424" stroke="url(#lg)" stroke-width="2"/>
+  <path d="M14 34V14h9.5c4.2 0 6.8 2.4 6.8 6.1 0 2.9-1.6 4.9-4.2 5.6L31 34h-5.2l-4.2-6H18.8V34H14zm4.8-9.8h4.5c1.8 0 2.8-.9 2.8-2.4s-1-2.4-2.8-2.4h-4.5v4.8z" fill="url(#lg)"/>
+  <text x="54" y="31" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="24" font-weight="800" letter-spacing="0.04em" fill="#f8fafc">RECKORA</text>
+</svg>

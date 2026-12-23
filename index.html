@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reckora — Platform Live Interaktif Gaming Indonesia</title>
+  <meta name="description" content="Reckora membangun platform live interaktif untuk kreator gaming Indonesia sejak 2022. Penonton bermain lewat komentar, masuk guild, melawan boss raid bersama AI Guard Administrator.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://reckora.my.id/">
+  <meta property="og:title" content="Reckora — Platform Live Interaktif Gaming Indonesia">
+  <meta property="og:description" content="Ubah penonton live menjadi guild petarung yang beraksi langsung lewat komentar. Berbasis di Situbondo, Indonesia sejak 2022.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://reckora.my.id/">
+  <meta property="og:image" content="https://reckora.my.id/assets/svg/og-cover.svg">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- SVG Role Sprite -->
+  <object type="image/svg+xml" data="assets/svg/role-icons.svg" style="display:none" aria-hidden="true"></object>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="r-pendekar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/></symbol>
+    <symbol id="r-pemanah" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 12l10 10 10-10L12 2z"/><path d="M12 8v8M8 12h8"/></symbol>
+    <symbol id="r-perapal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></symbol>
+    <symbol id="r-tabib" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v8M8 12h8"/></symbol>
+    <symbol id="r-bayangan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="r-masak" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 6 5 6 8c0 2 1 4 3 5v7h6v-7c2-1 3-3 3-5 0-3-2-6-6-6z"/></symbol>
+    <symbol id="r-necro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="7"/><circle cx="9.5" cy="9.5" r="1"/><circle cx="14.5" cy="9.5" r="1"/><path d="M9 17v4M15 17v4"/></symbol>
+    <symbol id="r-penjahat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+  </svg>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-page="home" aria-label="Beranda Reckora">
+        <img src="assets/svg/favicon.svg" alt="Logo Reckora" width="34" height="34">
+        <span>RECKORA</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi utama">
+        <button class="nav-link active" data-page="home">Home</button>
+        <button class="nav-link" data-page="produk">Produk</button>
+        <button class="nav-link" data-page="solusi">Solusi</button>
+        <button class="nav-link" data-page="teknologi">Teknologi</button>
+        <button class="nav-link" data-page="harga">Harga</button>
+        <button class="nav-link" data-page="tentang">Tentang</button>
+        <button class="nav-link" data-page="karier">Karier</button>
+        <button class="nav-link" data-page="blog">Blog</button>
+        <button class="nav-link" data-page="faq">FAQ</button>
+        <button class="nav-link" data-page="kontak">Kontak</button>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Buka menu navigasi">
+        ☰ Menu
+      </button>
+    </div>
+
+    <nav class="nav-mobile" id="mobileNav" aria-label="Navigasi seluler">
+      <button class="nav-link active" data-page="home">Home</button>
+      <button class="nav-link" data-page="produk">Produk</button>
+      <button class="nav-link" data-page="solusi">Solusi</button>
+      <button class="nav-link" data-page="teknologi">Teknologi</button>
+      <button class="nav-link" data-page="harga">Harga</button>
+      <button class="nav-link" data-page="tentang">Tentang</button>
+      <button class="nav-link" data-page="karier">Karier</button>
+      <button class="nav-link" data-page="blog">Blog</button>
+      <button class="nav-link" data-page="faq">Support / FAQ</button>
+      <button class="nav-link" data-page="kontak">Kontak</button>
+    </nav>
+  </header>
+
+  <main id="mainContent" class="container">
+
+    <!-- 1. HOME -->
+    <section id="page-home" class="page-view active" aria-labelledby="heroHeading">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Platform Live Interaktif Indonesia · Sejak 2022</span>
+          <h1 id="heroHeading">Ubah Komentar Penonton Menjadi Petualangan Guild Real-Time.</h1>
+          <p class="lead">Reckora membantu kreator gaming Indonesia menghadirkan sesi live interaktif: penonton bergabung ke guild, memilih role &amp; skill, lalu bertarung melawan boss raid bersama AI Guard Administrator.</p>
+          <div class="hero-cta">
+            <button class="btn btn-primary" data-page="kontak">Mulai Live Bersama Reckora</button>
+            <button class="btn btn-secondary" data-page="produk">Lihat Produk &amp; Fitur</button>
+          </div>
+          <div class="hero-meta">
+            <span>Bootstrapped sejak 2022</span>
+            <span>Situbondo, Indonesia</span>
+            <span>hello@reckora.my.id</span>
+          </div>
+        </div>
+
+        <!-- Interactive Live Guild Mockup -->
+        <aside class="guild-mockup" aria-label="Simulasi interaktif arena Live Guild Reckora">
+          <div class="mockup-top">
+            <span class="live-pill"><span class="live-dot"></span> SIMULASI LIVE GUILD</span>
+            <button class="btn btn-ghost btn-sm" id="toggleSimBtn">Jeda Simulasi</button>
+          </div>
+          <div class="boss-panel">
+            <div class="boss-head">
+              <span><strong>Boss Raid #14</strong> · Penjaga Gerbang Obsidian (Tier S)</span>
+              <span id="bossHpText" style="color:#fbbf24;font-weight:800">78% HP</span>
+            </div>
+            <div class="boss-bar-bg">
+              <div class="boss-bar-fill" id="bossHpBar"></div>
+            </div>
+          </div>
+          <div class="arena-preview">
+            <img src="assets/svg/hero-boss-raid.svg" alt="Visualisasi arena boss raid interaktif Reckora" width="640" height="360">
+          </div>
+          <div class="mockup-split">
+            <div class="mini-box">
+              <strong>Antrean Guild</strong>
+              <ul class="queue-list" id="queueList">
+                <li><span>@raka_n</span><span style="color:#fbbf24">Pendekar</span></li>
+                <li><span>@nisa.gg</span><span style="color:#fbbf24">Tabib</span></li>
+                <li><span>@dimas_k</span><span style="color:#fbbf24">Pemanah Langit</span></li>
+              </ul>
+            </div>
+            <div class="mini-box" id="memberCard">
+              <strong>Aktif di Arena</strong>
+              <div style="font-weight:700;color:#f8fafc">@raka_n</div>
+              <div style="color:#94a3b8;font-size:0.78rem">Role: Pendekar</div>
+              <div style="color:#2dd4bf;font-weight:700;margin-top:4px">DMG 420</div>
+            </div>
+          </div>
+          <div class="ai-guard-log" id="aiGuardLog">
+            <b>AI Guard Administrator</b><br>
+            AI Guard: "Komentar spam otomatis difilter. Arena tetap aman untuk semua penonton."
+          </div>
+        </aside>
+      </div>
+
+      <!-- Honest Product Metrics Strip -->
+      <div class="stats-strip" aria-label="Spesifikasi produk Reckora">
+        <div class="stat-card"><span class="stat-val">20</span><span class="stat-label">Boss Raid (Tier F–SSS)</span></div>
+        <div class="stat-card"><span class="stat-val">160</span><span class="stat-label">Skill Tier SSS–F</span></div>
+        <div class="stat-card"><span class="stat-val">8</span><span class="stat-label">Role Orisinal Guild</span></div>
+        <div class="stat-card"><span class="stat-val">Real-Time</span><span class="stat-label">Respons Komentar &amp; AI Guard</span></div>
+      </div>
+
+      <!-- Security & Trust -->
+      <div class="trust-box">
+        <div>
+          <h3>Keamanan &amp; Moderasi Otomatis</h3>
+          <p class="muted">AI Guard menolak spam, tautan mencurigakan, dan promosi judi secara otomatis sebelum tampil di overlay siaran Anda.</p>
+        </div>
+        <div>
+          <h3>Kontrol Penuh di Tangan Kreator</h3>
+          <p class="muted">Perlindungan data penonton, pengaturan aturan komunitas yang fleksibel, serta panel kreator untuk jeda atau atur ulang sesi kapan saja.</p>
+        </div>
+      </div>
+
+      <!-- Honest Beta Creator Invitation (no fake testimonials) -->
+      <section style="margin-top:44px">
+        <div class="section-head">
+          <span class="eyebrow">Program Kreator Beta</span>
+          <h2>Jadilah Kreator Beta Pertama Reckora</h2>
+          <p class="lead">Kami tidak menampilkan testimoni atau logo klien fiktif. Slot testimoni ini disiapkan khusus untuk kreator gaming nyata yang ikut uji coba beta dan memberi izin publikasi.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <span class="card-tag teal">Terbuka</span>
+            <h3>Kreator Gaming Live</h3>
+            <p class="muted">Tertarik menguji Live Guild Adventure di siaran Anda? Kirim profil kanal ke hello@reckora.my.id untuk akses beta.</p>
+          </div>
+          <div class="card">
+            <span class="card-tag teal">Terbuka</span>
+            <h3>Admin Komunitas</h3>
+            <p class="muted">Ingin mengadakan event boss raid mingguan untuk anggota komunitas? Kami bantu konfigurasi overlay dan aturan guild.</p>
+          </div>
+          <div class="card">
+            <span class="card-tag teal">Umpan Balik Langsung</span>
+            <h3>Tentukan Arah Fitur</h3>
+            <p class="muted">Setiap kreator beta berkesempatan memberikan masukan langsung pada penyeimbangan skill, boss raid, dan panel kreator.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- 2. PRODUK -->
+    <section id="page-produk" class="page-view" aria-labelledby="produkHeading">
+      <div class="section-head">
+        <span class="eyebrow">Produk &amp; Fitur</span>
+        <h2 id="produkHeading">Ekosistem Lengkap Live Interaktif Gaming</h2>
+        <p class="lead">Setiap modul dirancang agar penonton dapat langsung berpartisipasi lewat komentar tanpa perlu mengunduh aplikasi tambahan.</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter kategori fitur">
+        <button class="filter-btn active" data-cat="all">Semua Fitur</button>
+        <button class="filter-btn" data-cat="gameplay">Gameplay</button>
+        <button class="filter-btn" data-cat="ai">AI &amp; Moderasi</button>
+        <button class="filter-btn" data-cat="kreator">Panel Kreator</button>
+      </div>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="gameplay">
+          <span class="card-tag">Gameplay</span>
+          <h3>Live Guild Adventure</h3>
+          <p class="muted">Penonton otomatis masuk ke alur guild lewat komentar, membangun identitas karakter, dan beraksi bersama dalam satu layar siaran.</p>
+        </article>
+        <article class="card" data-cat="gameplay">
+          <span class="card-tag">Gameplay</span>
+          <h3>Boss Raid 20 Boss (Tier F–SSS)</h3>
+          <p class="muted">Dua puluh boss bertahap dari tier F hingga SSS dengan mekanik HP bar kolektif yang menuntut kerja sama seluruh chat live.</p>
+        </article>
+        <article class="card" data-cat="ai">
+          <span class="card-tag teal">AI &amp; Moderasi</span>
+          <h3>AI Guard Administrator</h3>
+          <p class="muted">Asisten otomatis yang membaca konteks komentar, memandu jalannya raid, menjawab pertanyaan dasar penonton, dan menjaga suasana arena.</p>
+        </article>
+        <article class="card" data-cat="gameplay">
+          <span class="card-tag">Gameplay</span>
+          <h3>Sistem Role &amp; Clan</h3>
+          <p class="muted">Delapan role orisinal dengan gaya bermain berbeda yang bisa dikombinasikan untuk membentuk clan komunitas di tiap siaran.</p>
+        </article>
+        <article class="card" data-cat="gameplay">
+          <span class="card-tag">Gameplay</span>
+          <h3>160 Skill Tier SSS–F</h3>
+          <p class="muted">Ragam skill aktif dan pasif dari tier F hingga SSS untuk menciptakan variasi strategi, efek serangan, dan dukungan tim.</p>
+        </article>
+        <article class="card" data-cat="kreator">
+          <span class="card-tag">Panel Kreator</span>
+          <h3>Antrean &amp; Gift VIP</h3>
+          <p class="muted">Manajemen antrean adil untuk penonton reguler dan dukungan jalur prioritas VIP agar interaksi tetap tertib saat chat padat.</p>
+        </article>
+        <article class="card" data-cat="ai">
+          <span class="card-tag teal">AI &amp; Moderasi</span>
+          <h3>Moderasi Komentar Otomatis</h3>
+          <p class="muted">Penyaringan spam, tautan eksternal berisiko, dan kata kunci promosi judi sebelum pesan masuk ke antrean atau overlay.</p>
+        </article>
+        <article class="card" data-cat="kreator">
+          <span class="card-tag">Panel Kreator</span>
+          <h3>Panel Kreator</h3>
+          <p class="muted">Kendali penuh atas tingkat kesulitan boss, mode moderasi, kecepatan antrean, dan reset sesi raid dalam satu tampilan ringkas.</p>
+        </article>
+      </div>
+
+      <h3 style="margin-top:34px;margin-bottom:14px">8 Role Orisinal Reckora</h3>
+      <div class="grid-4">
+        <div class="role-chip"><svg><use href="#r-pendekar"/></svg><span><strong>Pendekar</strong></span></div>
+        <div class="role-chip"><svg><use href="#r-pemanah"/></svg><span><strong>Pemanah Langit</strong></span></div>
+        <div class="role-chip"><svg><use href="#r-perapal"/></svg><span><strong>Perapal</strong></span></div>
+        <div class="role-chip"><svg><use href="#r-tabib"/></svg><span><strong>Tabib</strong></span></div>
+        <div class="role-chip"><svg><use href="#r-bayangan"/></svg><span><strong>Bayangan</strong></span></div>
+        <div class="role-chip"><svg><use href="#r-masak"/></svg><span><strong>Juru Masak</strong></span></div>
+        <div class="role-chip"><svg><use href="#r-necro"/></svg><span><strong>Necromancer</strong></span></div>
+        <div class="role-chip"><svg><use href="#r-penjahat"/></svg><span><strong>Penjahat</strong></span></div>
+      </div>
+    </section>
+
+    <!-- 3. SOLUSI -->
+    <section id="page-solusi" class="page-view" aria-labelledby="solusiHeading">
+      <div class="section-head">
+        <span class="eyebrow">Solusi</span>
+        <h2 id="solusiHeading">Dirancang untuk Kebutuhan Nyata Ekosistem Live</h2>
+        <p class="lead">Tiga segmen utama yang mendapatkan manfaat langsung dari interaksi komentar real-time.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="card-tag">Kreator Live</span>
+          <h3>Masalah</h3>
+          <p class="muted">Chat cepat berlalu dan penonton pasif mudah berpindah ke siaran lain saat jeda permainan.</p>
+          <h3 style="margin-top:14px">Solusi Reckora</h3>
+          <p class="muted">Live Guild Adventure mengubah komentar menjadi aksi menyerang boss raid dan mengelola antrean otomatis.</p>
+          <h3 style="margin-top:14px">Hasil</h3>
+          <p class="muted">Alur siaran lebih terstruktur dan penonton memiliki alasan jelas untuk bertahan dan kembali di sesi berikutnya.</p>
+        </article>
+        <article class="card">
+          <span class="card-tag teal">Komunitas Gaming</span>
+          <h3>Masalah</h3>
+          <p class="muted">Event komunitas sulit melibatkan anggota non-gamer atau penonton mobile yang hanya menonton live.</p>
+          <h3 style="margin-top:14px">Solusi Reckora</h3>
+          <p class="muted">Sistem role, clan, dan 20 boss raid memungkinkan seluruh anggota ikut bertarung cukup dari kolom komentar.</p>
+          <h3 style="margin-top:14px">Hasil</h3>
+          <p class="muted">Partisipasi anggota lebih merata tanpa hambatan perangkat atau instalasi game tambahan.</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">Aktivasi Brand</span>
+          <h3>Masalah</h3>
+          <p class="muted">Iklan pasif di tengah siaran kerap diabaikan oleh penonton gaming muda.</p>
+          <h3 style="margin-top:14px">Solusi Reckora</h3>
+          <p class="muted">Integrasi tema boss raid atau tantangan guild khusus dengan moderasi aman untuk menjaga citra brand.</p>
+          <h3 style="margin-top:14px">Hasil</h3>
+          <p class="muted">Pengalaman aktivasi live yang lebih diingat karena audiens berinteraksi langsung sepanjang sesi.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. TEKNOLOGI -->
+    <section id="page-teknologi" class="page-view" aria-labelledby="tekHeading">
+      <div class="section-head">
+        <span class="eyebrow">Teknologi &amp; Arsitektur</span>
+        <h2 id="tekHeading">Arsitektur Ringan, Aman, dan Mudah Diintegrasikan</h2>
+        <p class="lead">Kami menjelaskan komponen teknis secara jujur dan transparan, tanpa mengklaim sertifikasi eksternal yang belum dimiliki.</p>
+      </div>
+      <div style="margin-bottom:24px;border-radius:18px;overflow:hidden;border:1px solid var(--border)">
+        <img src="assets/svg/architecture-diagram.svg" alt="Diagram arsitektur Reckora: Bridge Komentar, AI Guard, Overlay HTML5, dan Cloud GPU" width="840" height="300">
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Overlay HTML5 Real-Time</h3>
+          <p class="muted">Tampilan browser source ringan yang menerima pembaruan state secara langsung untuk kompatibilitas lancar di OBS Studio.</p>
+        </article>
+        <article class="card">
+          <h3>Bridge Komentar Live</h3>
+          <p class="muted">Penghubung pesan penonton dari platform live ke mesin antrean guild agar setiap perintah diproses secara berurutan.</p>
+        </article>
+        <article class="card">
+          <h3>AI Guard &amp; Moderasi</h3>
+          <p class="muted">Kombinasi aturan filter deterministik dan pemrosesan teks untuk menolak spam, tautan berisiko, dan promosi terlarang.</p>
+        </article>
+        <article class="card">
+          <h3>Text-to-Speech Bahasa Indonesia</h3>
+          <p class="muted">Dukungan pembacaan notifikasi penting dan respons AI Guard dalam Bahasa Indonesia agar kreator tetap fokus bermain.</p>
+        </article>
+        <article class="card">
+          <h3>Cloud GPU untuk Streaming</h3>
+          <p class="muted">Opsi infrastruktur komputasi awan untuk kebutuhan rendering overlay atau siaran berdurasi panjang bagi studio dan kreator.</p>
+        </article>
+        <article class="card">
+          <h3>Keamanan &amp; Privasi</h3>
+          <p class="muted">Minimasi penyimpanan data penonton, kontrol moderasi penuh oleh kreator, dan pemisahan konfigurasi antar kanal.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. HARGA -->
+    <section id="page-harga" class="page-view" aria-labelledby="hargaHeading">
+      <div class="section-head">
+        <span class="eyebrow">Harga</span>
+        <h2 id="hargaHeading">Pilihan Paket Sesuai Skala Siaran</h2>
+        <p class="lead">Saat ini kami membuka harga perkenalan. Hubungi <strong>hello@reckora.my.id</strong> untuk penawaran final sesuai kebutuhan kanal Anda.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card price-card">
+          <div>
+            <span class="card-tag teal">Pemula</span>
+            <h3>Paket Pemula</h3>
+            <div class="price-tag">Harga perkenalan — hubungi hello@reckora.my.id</div>
+            <ul class="feature-list">
+              <li>Overlay HTML5 Live Guild dasar</li>
+              <li>Sistem antrean komentar standar</li>
+              <li>Filter spam &amp; tautan dasar</li>
+              <li>Panduan integrasi mandiri</li>
+            </ul>
+          </div>
+          <button class="btn btn-secondary" data-page="kontak">Hubungi Kami</button>
+        </article>
+        <article class="card price-card featured">
+          <div>
+            <span class="card-tag">Kreator</span>
+            <h3>Paket Kreator</h3>
+            <div class="price-tag">Harga perkenalan — hubungi hello@reckora.my.id</div>
+            <ul class="feature-list">
+              <li>20 Boss Raid (Tier F–SSS) &amp; 160 skill</li>
+              <li>8 Role orisinal &amp; sistem clan</li>
+              <li>AI Guard Administrator &amp; TTS Indonesia</li>
+              <li>Antrean prioritas &amp; Gift VIP</li>
+            </ul>
+          </div>
+          <button class="btn btn-primary" data-page="kontak">Mulai Konsultasi</button>
+        </article>
+        <article class="card price-card">
+          <div>
+            <span class="card-tag teal">Studio</span>
+            <h3>Paket Studio / Brand</h3>
+            <div class="price-tag">Harga perkenalan — hubungi hello@reckora.my.id</div>
+            <ul class="feature-list">
+              <li>Kustomisasi tema boss &amp; overlay brand</li>
+              <li>Pendampingan konfigurasi cloud GPU</li>
+              <li>Manajemen multi-kanal &amp; event khusus</li>
+              <li>Dukungan teknis prioritas</li>
+            </ul>
+          </div>
+          <button class="btn btn-secondary" data-page="kontak">Diskusi Kebutuhan</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. TENTANG -->
+    <section id="page-tentang" class="page-view" aria-labelledby="tentangHeading">
+      <div class="section-head">
+        <span class="eyebrow">Tentang Kami</span>
+        <h2 id="tentangHeading">Membangun dari Situbondo sejak 2022</h2>
+        <p class="lead">Reckora adalah perusahaan teknologi kreatif yang berkembang secara bootstrapped sejak 2022 di Situbondo, Indonesia, berfokus pada pengalaman live interaktif bagi kreator gaming.</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Misi Kami</h3>
+          <p class="muted">Membantu kreator gaming Indonesia membangun siaran yang lebih hidup, aman, dan berkelanjutan melalui teknologi interaksi real-time yang ringan dan mudah dipakai.</p>
+        </article>
+        <article class="card">
+          <h3>Nilai Utama</h3>
+          <p class="muted">Kejujuran produk, efisiensi teknis, keselamatan komunitas dari spam/judi online, dan keberpihakan pada kreator independen.</p>
+        </article>
+      </div>
+      <h3 style="margin-top:32px;margin-bottom:14px">Roadmap 2026–2027</h3>
+      <div class="grid-4">
+        <article class="card"><span class="card-tag">Q4 2026</span><h3>Live Guild</h3><p class="muted">Penyempurnaan mekanik gabung guild lewat komentar dan sistem 8 role.</p></article>
+        <article class="card"><span class="card-tag">Q1 2027</span><h3>Boss Raid</h3><p class="muted">Ekspansi penuh 20 boss tier F–SSS dan penyeimbangan 160 skill.</p></article>
+        <article class="card"><span class="card-tag teal">Q2 2027</span><h3>Panel Kreator</h3><p class="muted">Dashboard pengaturan antrean, moderasi, dan ringkasan sesi.</p></article>
+        <article class="card"><span class="card-tag teal">Q3–Q4 2027</span><h3>Monetisasi Kreator</h3><p class="muted">Fitur dukungan event komunitas dan aktivasi brand yang aman.</p></article>
+      </div>
+    </section>
+
+    <!-- 7. KARIER -->
+    <section id="page-karier" class="page-view" aria-labelledby="karierHeading">
+      <div class="section-head">
+        <span class="eyebrow">Karier</span>
+        <h2 id="karierHeading">Bergabung Membangun Platform Live Interaktif</h2>
+        <p class="lead">Kami menyambut talenta yang rapi dalam bekerja, terbiasa belajar mandiri, dan menyukai ekosistem gaming atau aplikasi real-time.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="card-tag teal">Remote / Umum</span>
+          <h3>Frontend &amp; Overlay Engineer</h3>
+          <p class="muted">Membangun overlay HTML5/CSS/JS yang ringan, responsif, dan mulus untuk kebutuhan siaran live.</p>
+        </article>
+        <article class="card">
+          <span class="card-tag teal">Remote / Umum</span>
+          <h3>Game Balance &amp; Content Designer</h3>
+          <p class="muted">Merancang variasi skill, alur boss raid, dan pengalaman guild agar tetap seru bagi penonton.</p>
+        </article>
+        <article class="card">
+          <span class="card-tag teal">Remote / Umum</span>
+          <h3>Creator Community Specialist</h3>
+          <p class="muted">Mendampingi kreator beta saat setup pertama dan mengumpulkan masukan produk secara terstruktur.</p>
+        </article>
+      </div>
+      <div class="card" style="margin-top:20px">
+        <h3>Cara Melamar</h3>
+        <p class="muted">Kirim CV singkat dan portofolio proyek relevan ke <strong>hello@reckora.my.id</strong> dengan subjek <em>[Karier] Posisi — Nama Anda</em>.</p>
+      </div>
+    </section>
+
+    <!-- 8. BLOG -->
+    <section id="page-blog" class="page-view" aria-labelledby="blogHeading">
+      <div class="section-head">
+        <span class="eyebrow">Blog</span>
+        <h2 id="blogHeading">Catatan Teknis &amp; Produk Reckora</h2>
+        <p class="lead">Pembahasan praktis seputar siaran interaktif, moderasi otomatis, dan desain overlay untuk kreator Indonesia.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="card-tag">14 Desember 2026</span>
+          <h3>Mengapa Komentar Live Gaming Bisa Jadi Mekanik Gameplay Utama</h3>
+          <p class="muted">Bagaimana mengubah arus komentar cepat menjadi antrean guild dan pertempuran boss raid yang rapi.</p>
+          <button class="btn btn-ghost btn-sm" data-blog="blog-1" style="margin-top:12px">Baca Artikel</button>
+        </article>
+        <article class="card">
+          <span class="card-tag teal">2 Desember 2026</span>
+          <h3>Merancang Moderasi Otomatis Tanpa Mematikan Keseruan</h3>
+          <p class="muted">Prinsip penyaringan spam, tautan, dan promosi judi pada platform live interaktif.</p>
+          <button class="btn btn-ghost btn-sm" data-blog="blog-2" style="margin-top:12px">Baca Artikel</button>
+        </article>
+        <article class="card">
+          <span class="card-tag">18 November 2026</span>
+          <h3>Menyiapkan Overlay HTML5 Ringan untuk Streamer Menengah</h3>
+          <p class="muted">Strategi menjaga beban CPU/GPU lokal tetap rendah saat menjalankan game dan OBS bersamaan.</p>
+          <button class="btn btn-ghost btn-sm" data-blog="blog-3" style="margin-top:12px">Baca Artikel</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- 9. SUPPORT / FAQ -->
+    <section id="page-faq" class="page-view" aria-labelledby="faqHeading">
+      <div class="section-head">
+        <span class="eyebrow">Support / FAQ</span>
+        <h2 id="faqHeading">Pertanyaan yang Sering Diajukan</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>Bagaimana cara mulai menggunakan Reckora?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">Hubungi kami melalui form Kontak atau email ke hello@reckora.my.id untuk menjadwalkan onboarding kreator beta dan konfigurasi overlay awal.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>Perangkat apa yang dibutuhkan kreator?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">PC atau laptop yang mampu menjalankan aplikasi siaran seperti OBS Studio dengan browser source. Pemrosesan logika guild dan moderasi dirancang ringan agar tidak membebani perangkat lokal.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>Platform live apa saja yang didukung?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">Arsitektur bridge komentar kami dirancang modular untuk mendukung integrasi platform live streaming populer yang menyediakan alur komentar publik.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>Bagaimana sistem moderasi komentar bekerja?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">AI Guard menyaring spam, tautan eksternal mencurigakan, dan promosi judi sebelum komentar ditampilkan. Kreator tetap memiliki kontrol penuh untuk mengatur aturan tambahan.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>Bagaimana skema pembayaran saat ini?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">Kami sedang membuka harga perkenalan. Rincian metode pembayaran dan penyesuaian paket akan disampaikan resmi melalui hello@reckora.my.id.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>Ke mana saya menghubungi bantuan teknis?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">Silakan kirim email ke hello@reckora.my.id dengan menyertakan deskripsi kendala dan nama kanal Anda.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. KONTAK -->
+    <section id="page-kontak" class="page-view" aria-labelledby="kontakHeading">
+      <div class="section-head">
+        <span class="eyebrow">Kontak</span>
+        <h2 id="kontakHeading">Hubungi Tim Reckora</h2>
+        <p class="lead">Email resmi: <strong>hello@reckora.my.id</strong> · Lokasi: Situbondo, Indonesia.</p>
+      </div>
+      <div class="grid-2">
+        <form class="card form-grid" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cName">Nama Lengkap</label>
+            <input type="text" id="cName" required autocomplete="name" placeholder="Nama Anda">
+          </div>
+          <div class="field">
+            <label for="cEmail">Email</label>
+            <input type="email" id="cEmail" required autocomplete="email" placeholder="nama@domain.com">
+          </div>
+          <div class="field">
+            <label for="cMsg">Pesan</label>
+            <textarea id="cMsg" rows="5" required placeholder="Ceritakan kebutuhan live interaktif, komunitas, atau pertanyaan Anda"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+        <div class="card">
+          <h3>Informasi Resmi</h3>
+          <p class="muted"><strong>Email:</strong> hello@reckora.my.id</p>
+          <p class="muted"><strong>Domain:</strong> reckora.my.id</p>
+          <p class="muted"><strong>Basis Operasi:</strong> Situbondo, Jawa Timur, Indonesia</p>
+          <p class="muted"><strong>Jam Respons:</strong> Senin–Jumat, 09.00–17.00 WIB (estimasi balasan maksimal 2 hari kerja).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11A. PRIVACY POLICY -->
+    <section id="page-privacy" class="page-view" aria-labelledby="privacyHeading">
+      <div class="section-head">
+        <span class="eyebrow">Legal · Berlaku 23 Desember 2026</span>
+        <h2 id="privacyHeading">Privacy Policy</h2>
+      </div>
+      <article class="card">
+        <h3>1. Ruang Lingkup</h3>
+        <p class="muted">Kebijakan Privasi ini menjelaskan bagaimana Reckora mengelola informasi pada situs reckora.my.id dan layanan live interaktif terkait.</p>
+        <h3>2. Data yang Diproses</h3>
+        <p class="muted">Pada layanan live interaktif, sistem memproses komentar publik, nama pengguna tampilan, dan interaksi event selama sesi berlangsung untuk menjalankan gameplay dan moderasi. Kami tidak menjual data pribadi kepada pihak ketiga.</p>
+        <h3>3. Keamanan</h3>
+        <p class="muted">Kami menerapkan prinsip minimasi data dan filter moderasi otomatis guna mengurangi paparan tautan atau konten berbahaya di siaran.</p>
+        <h3>4. Kontak Privasi</h3>
+        <p class="muted">Pertanyaan mengenai privasi atau permintaan penghapusan data dapat dikirim ke <strong>hello@reckora.my.id</strong>.</p>
+      </article>
+    </section>
+
+    <!-- 11B. TERMS OF SERVICE -->
+    <section id="page-terms" class="page-view" aria-labelledby="termsHeading">
+      <div class="section-head">
+        <span class="eyebrow">Legal · Berlaku 23 Desember 2026</span>
+        <h2 id="termsHeading">Terms of Service</h2>
+      </div>
+      <article class="card">
+        <h3>1. Penggunaan Layanan</h3>
+        <p class="muted">Pengguna wajib menggunakan layanan Reckora secara wajar, mematuhi hukum yang berlaku di Indonesia, serta mematuhi ketentuan platform streaming yang digunakan.</p>
+        <h3>2. Larangan Penyalahgunaan</h3>
+        <p class="muted">Dilarang menggunakan Reckora untuk menyebarkan spam, konten melanggar hukum, tautan phishing, atau promosi judi dalam bentuk apa pun.</p>
+        <h3>3. Ketersediaan &amp; Pembaruan</h3>
+        <p class="muted">Fitur dapat diperbarui atau disesuaikan seiring pengembangan produk dari versi beta ke rilis stabil.</p>
+        <h3>4. Kontak</h3>
+        <p class="muted">Pertanyaan terkait ketentuan layanan ini dapat dikirim ke <strong>hello@reckora.my.id</strong>.</p>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- Blog Modal -->
+  <div class="modal-backdrop" id="blogModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
+        <div>
+          <span class="card-tag teal" id="modalDate"></span>
+          <h2 id="modalTitle" style="margin-top:6px"></h2>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="closeModal" aria-label="Tutup artikel">Tutup</button>
+      </div>
+      <div id="modalBody" class="muted" style="margin-top:14px"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand" data-page="home">
+            <img src="assets/svg/favicon.svg" alt="Logo Reckora" width="32" height="32">
+            <span>RECKORA</span>
+          </a>
+          <p class="muted" style="margin-top:10px;max-width:300px">Platform live interaktif untuk kreator gaming Indonesia sejak 2022. Situbondo, Indonesia.</p>
+          <p><a href="mailto:hello@reckora.my.id" style="color:#fbbf24;font-weight:600">hello@reckora.my.id</a></p>
+        </div>
+        <div>
+          <strong>Produk</strong>
+          <ul class="footer-links">
+            <li><button data-page="home">Home</button></li>
+            <li><button data-page="produk">Produk</button></li>
+            <li><button data-page="solusi">Solusi</button></li>
+            <li><button data-page="teknologi">Teknologi</button></li>
+            <li><button data-page="harga">Harga</button></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Perusahaan</strong>
+          <ul class="footer-links">
+            <li><button data-page="tentang">Tentang</button></li>
+            <li><button data-page="karier">Karier</button></li>
+            <li><button data-page="blog">Blog</button></li>
+            <li><button data-page="faq">Support / FAQ</button></li>
+            <li><button data-page="kontak">Kontak</button></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Legal</strong>
+          <ul class="footer-links">
+            <li><button data-page="privacy">Privacy Policy</button></li>
+            <li><button data-page="terms">Terms of Service</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2022–2026 Reckora · Situbondo, Indonesia</span>
+        <span>reckora.my.id</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
